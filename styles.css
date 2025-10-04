@@ -12,4 +12,9 @@ body{
 .container2 {
     display: grid;
     grid-template-columns: 50% 50%;
+    background-color: rgb(197, 250, 197);
+}
+
+.container {
+    background-color: lightgreen;
 }

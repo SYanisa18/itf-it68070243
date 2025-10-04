@@ -14,22 +14,25 @@
     </nav>
     <div class="container">
         <div>
-            <img src="owl.png" width="96" alt="owl" />
+            <img src="img/owl.png" width="125" height="125" alt="owl" />
             <h1>ITF Simple Bank</h1>
             <p>Welcome to my first HTML + CSS + JS website!</p>
-            <textarea name="" id=""></textarea>
+            <textarea name="comment" id="comment" rows="15" cols="150"></textarea>
         </div>
     </div>
     <div class="container2">
         <div>
             <h2>Account Overview</h2>
+            <img src="img/user.png" width="90" height="90" alt="user" />
             <h3>Account Information</h3>
             <p>Name: Yanisa Suriyadechvong</p>
-            <p>Type: Saving Account</p>
+            <p>Type: Savings Account</p>
+            <img src="img/briefcase.png" width="90" height="90" alt="briefcase" />
             <h2>Balance Information</h2>
             Current account balance: <input type="number" id="myinput0" value="0">
-            <p>Current cash balance: <input type="number" id="myinput1" value="0"></p>
-            <button onclick="add()">Change</button>
+            <p>Current cash balance: <input type="number" id="myinput1" value="0">
+            <button onclick="add()">Change</button></p>
+            <img src="img/toolbox.png" width="90" height="90" alt="toolbox" />
             <h2>Bank Operation</h2>
             <select name="bank" id="bank">
                 <option value="Deposit">Deposit</option>
@@ -40,15 +43,16 @@
         </div>
         <div>
             <h2>Financial Tools</h2>
+            <img src="img/coins.png" width="90" height="90" alt="coins" />
             <h3>Currency Converter</h3>
             Input balance: <input type="number" id="myinput2" value="0">
-            <p>Output balance: <input type="number" id="myinput3" value="0"></p>
-            <p>Input currency:</p>
+            <p>Output balance: <input type="number" id="myoutput" value="0"></p>
+            <p>Input currency:
             <select name="currency" id="currency">
                 <option value="USD">USD</option>
                 <option value="THB">THB</option>
             </select>
-            <button>Convert</button>
+            <button>Convert</button></p>
         </div>
     </div>
     <script src="script.js"></script>
